@@ -1,7 +1,11 @@
-
-node_modules
-dist
+# Aqua Vault recommended .gitignore
+node_modules/
+dist/
 .env
 .DS_Store
+Thumbs.db
 *.log
-public/frames
+public/frames/
+# OS junk
+*.tmp
+# LFS assets
